@@ -1,7 +1,7 @@
 {
   "dealership": "Destination Kingsway Honda Vancouver",
-  "generated_at": "2026-11-18T20:29:57",
-  "vehicle_count": 180,
+  "generated_at": "2026-12-10T15:19:20",
+  "vehicle_count": 163,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
@@ -589,28 +589,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2025 Honda Accord Sedan SE",
-      "vin": "1HGCY1F46SA800659",
-      "url": "https://willyml1979-dotcom.github.io/destination-kingsway-honda-vancouver-mirror/new/ef62fc6c7b27.html",
-      "year": 2025,
-      "make": "Honda",
-      "model": "Accord",
-      "condition": "new",
-      "price": 40760.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2025 Honda Accord Sedan SE",
-      "vin": "1HGCY1F42SA800738",
-      "url": "https://willyml1979-dotcom.github.io/destination-kingsway-honda-vancouver-mirror/new/b961785a0cd7.html",
-      "year": 2025,
-      "make": "Honda",
-      "model": "Accord",
-      "condition": "new",
-      "price": 41310.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2025 Mazda CX-5 Skyactiv G | Adventure Ready",
       "vin": "JM3KFBCL3S0559772",
       "url": "https://willyml1979-dotcom.github.io/destination-kingsway-honda-vancouver-mirror/used/d5fdc190a91c.html",
@@ -732,17 +710,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Honda Accord Hybrid Sport-L eCVT",
-      "vin": "1HGCY2F73TA801656",
-      "url": "https://willyml1979-dotcom.github.io/destination-kingsway-honda-vancouver-mirror/new/fd725f8d5780.html",
-      "year": 2026,
-      "make": "Honda",
-      "model": "Accord Hybrid",
-      "condition": "new",
-      "price": 47304.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2026 Honda Accord Hybrid Touring eCVT",
       "vin": "1HGCY2F82TA801771",
       "url": "https://willyml1979-dotcom.github.io/destination-kingsway-honda-vancouver-mirror/new/52367db1de32.html",
@@ -765,36 +732,14 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Honda Accord Hybrid Touring eCVT",
-      "vin": "1HGCY2F88TA801810",
-      "url": "https://willyml1979-dotcom.github.io/destination-kingsway-honda-vancouver-mirror/new/99950ef0b12b.html",
+      "name": "2026 Honda Accord Hybrid Touring",
+      "vin": "1HGCY2F85TA802672",
+      "url": "https://willyml1979-dotcom.github.io/destination-kingsway-honda-vancouver-mirror/new/132ca7363622.html",
       "year": 2026,
       "make": "Honda",
       "model": "Accord Hybrid",
       "condition": "new",
       "price": 49804.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Honda Civic Sedan Hybrid Sport AWD | Style & Performance",
-      "vin": "2HGFE4F87TH012308",
-      "url": "https://willyml1979-dotcom.github.io/destination-kingsway-honda-vancouver-mirror/new/16d21eed39ef.html",
-      "year": 2026,
-      "make": "Honda",
-      "model": "Civic Hybrid",
-      "condition": "new",
-      "price": 37704.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Honda Civic Sedan Hybrid Sport Touring eCVT",
-      "vin": "2HGFE4F86TH017175",
-      "url": "https://willyml1979-dotcom.github.io/destination-kingsway-honda-vancouver-mirror/new/deaee9585623.html",
-      "year": 2026,
-      "make": "Honda",
-      "model": "Civic Hybrid",
-      "condition": "new",
-      "price": 41204.0,
       "price_currency": "CAD"
     },
     {
@@ -842,28 +787,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Honda Civic Sedan Hybrid Sport Touring eCVT",
-      "vin": "2HGFE4F84TH017871",
-      "url": "https://willyml1979-dotcom.github.io/destination-kingsway-honda-vancouver-mirror/new/f906eabfe216.html",
-      "year": 2026,
-      "make": "Honda",
-      "model": "Civic Hybrid",
-      "condition": "new",
-      "price": 41204.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Honda Civic Sedan Hybrid Sport eCVT",
-      "vin": "2HGFE4F88TH020482",
-      "url": "https://willyml1979-dotcom.github.io/destination-kingsway-honda-vancouver-mirror/new/10b38e5c470f.html",
-      "year": 2026,
-      "make": "Honda",
-      "model": "Civic Hybrid",
-      "condition": "new",
-      "price": 37704.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2026 Honda Civic Sedan Hybrid Sport",
       "vin": "2HGFE4F86TH020805",
       "url": "https://willyml1979-dotcom.github.io/destination-kingsway-honda-vancouver-mirror/new/585b10020b48.html",
@@ -872,50 +795,6 @@
       "model": "Civic Hybrid",
       "condition": "new",
       "price": 37704.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Honda Civic Sedan Sport CVT",
-      "vin": "2HGFE2F5XTH110775",
-      "url": "https://willyml1979-dotcom.github.io/destination-kingsway-honda-vancouver-mirror/new/d214a0114b14.html",
-      "year": 2026,
-      "make": "Honda",
-      "model": "Civic",
-      "condition": "new",
-      "price": 35260.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Honda Civic Sedan Sport CVT",
-      "vin": "2HGFE2F50TH110588",
-      "url": "https://willyml1979-dotcom.github.io/destination-kingsway-honda-vancouver-mirror/new/e93b15b0d4a9.html",
-      "year": 2026,
-      "make": "Honda",
-      "model": "Civic",
-      "condition": "new",
-      "price": 35810.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Honda Civic Sedan Sport CVT",
-      "vin": "2HGFE2F55TH110571",
-      "url": "https://willyml1979-dotcom.github.io/destination-kingsway-honda-vancouver-mirror/new/e8fc6cca7a68.html",
-      "year": 2026,
-      "make": "Honda",
-      "model": "Civic",
-      "condition": "new",
-      "price": 35810.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Honda Civic Sedan Sport CVT",
-      "vin": "2HGFE2F5XTH111084",
-      "url": "https://willyml1979-dotcom.github.io/destination-kingsway-honda-vancouver-mirror/new/d4e0535b53e7.html",
-      "year": 2026,
-      "make": "Honda",
-      "model": "Civic",
-      "condition": "new",
-      "price": 35810.0,
       "price_currency": "CAD"
     },
     {
@@ -931,116 +810,6 @@
     },
     {
       "name": "2026 Honda Civic Sedan Sport CVT",
-      "vin": "2HGFE2F54TH112344",
-      "url": "https://willyml1979-dotcom.github.io/destination-kingsway-honda-vancouver-mirror/new/968991e12e52.html",
-      "year": 2026,
-      "make": "Honda",
-      "model": "Civic",
-      "condition": "new",
-      "price": 35810.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Honda Civic Sedan Sport CVT",
-      "vin": "2HGFE2F58TH111522",
-      "url": "https://willyml1979-dotcom.github.io/destination-kingsway-honda-vancouver-mirror/new/46b1c914b5fc.html",
-      "year": 2026,
-      "make": "Honda",
-      "model": "Civic",
-      "condition": "new",
-      "price": 35810.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Honda Civic Sedan Sport CVT",
-      "vin": "2HGFE2F52TH113900",
-      "url": "https://willyml1979-dotcom.github.io/destination-kingsway-honda-vancouver-mirror/new/33c0a421501a.html",
-      "year": 2026,
-      "make": "Honda",
-      "model": "Civic",
-      "condition": "new",
-      "price": 35810.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Honda Civic Sedan Sport",
-      "vin": "2HGFE2F51TH114150",
-      "url": "https://willyml1979-dotcom.github.io/destination-kingsway-honda-vancouver-mirror/new/99b8e386d05d.html",
-      "year": 2026,
-      "make": "Honda",
-      "model": "Civic",
-      "condition": "new",
-      "price": 35260.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Honda Civic Sedan LX CVT",
-      "vin": "2HGFE2F25TH115999",
-      "url": "https://willyml1979-dotcom.github.io/destination-kingsway-honda-vancouver-mirror/new/2c28f10dd9ea.html",
-      "year": 2026,
-      "make": "Honda",
-      "model": "Civic",
-      "condition": "new",
-      "price": 31950.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Honda Civic Sedan LX CVT",
-      "vin": "2HGFE2F29TH114578",
-      "url": "https://willyml1979-dotcom.github.io/destination-kingsway-honda-vancouver-mirror/new/0ca180843ada.html",
-      "year": 2026,
-      "make": "Honda",
-      "model": "Civic",
-      "condition": "new",
-      "price": 31950.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Honda Civic Sedan LX CVT",
-      "vin": "2HGFE2F24TH116013",
-      "url": "https://willyml1979-dotcom.github.io/destination-kingsway-honda-vancouver-mirror/new/2c12a68ef726.html",
-      "year": 2026,
-      "make": "Honda",
-      "model": "Civic",
-      "condition": "new",
-      "price": 31950.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Honda Civic Sedan Sport CVT",
-      "vin": "2HGFE2F53TH116840",
-      "url": "https://willyml1979-dotcom.github.io/destination-kingsway-honda-vancouver-mirror/new/3b3e6c3e3323.html",
-      "year": 2026,
-      "make": "Honda",
-      "model": "Civic",
-      "condition": "new",
-      "price": 35810.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Honda Civic Sedan LX CVT",
-      "vin": "2HGFE2F28TH116905",
-      "url": "https://willyml1979-dotcom.github.io/destination-kingsway-honda-vancouver-mirror/new/e924fcbdefef.html",
-      "year": 2026,
-      "make": "Honda",
-      "model": "Civic",
-      "condition": "new",
-      "price": 31950.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Honda Civic Sedan LX CVT",
-      "vin": "2HGFE2F25TH116859",
-      "url": "https://willyml1979-dotcom.github.io/destination-kingsway-honda-vancouver-mirror/new/71061488a26a.html",
-      "year": 2026,
-      "make": "Honda",
-      "model": "Civic",
-      "condition": "new",
-      "price": 31950.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Honda Civic Sedan Sport CVT",
       "vin": "2HGFE2F55TH112529",
       "url": "https://willyml1979-dotcom.github.io/destination-kingsway-honda-vancouver-mirror/new/108ae6333f54.html",
       "year": 2026,
@@ -1048,28 +817,6 @@
       "model": "Civic",
       "condition": "new",
       "price": 35810.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Honda CR-V Hybrid EX-L AWD",
-      "vin": "2HKRS6H76TH248640",
-      "url": "https://willyml1979-dotcom.github.io/destination-kingsway-honda-vancouver-mirror/new/7700a65676e8.html",
-      "year": 2026,
-      "make": "Honda",
-      "model": "CR-V",
-      "condition": "new",
-      "price": 52474.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Honda CR-V Hybrid Sport AWD",
-      "vin": "2HKRS6H55TH243220",
-      "url": "https://willyml1979-dotcom.github.io/destination-kingsway-honda-vancouver-mirror/new/eaf53ae7fbf8.html",
-      "year": 2026,
-      "make": "Honda",
-      "model": "CR-V",
-      "condition": "new",
-      "price": 49674.0,
       "price_currency": "CAD"
     },
     {
@@ -1081,28 +828,6 @@
       "model": "CR-V",
       "condition": "new",
       "price": 49674.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Honda CR-V Hybrid Sport AWD",
-      "vin": "2HKRS6H58TH250663",
-      "url": "https://willyml1979-dotcom.github.io/destination-kingsway-honda-vancouver-mirror/new/342e2d3dd1f4.html",
-      "year": 2026,
-      "make": "Honda",
-      "model": "CR-V",
-      "condition": "new",
-      "price": 49674.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Honda CR-V Hybrid Touring AWD",
-      "vin": "2HKRS6H95TH239820",
-      "url": "https://willyml1979-dotcom.github.io/destination-kingsway-honda-vancouver-mirror/new/3550de9c511d.html",
-      "year": 2026,
-      "make": "Honda",
-      "model": "CR-V",
-      "condition": "new",
-      "price": 54974.0,
       "price_currency": "CAD"
     },
     {
@@ -1128,17 +853,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Honda CR-V LX AWD",
-      "vin": "2HKRS4H25TH111746",
-      "url": "https://willyml1979-dotcom.github.io/destination-kingsway-honda-vancouver-mirror/new/5a82eb609b7e.html",
-      "year": 2026,
-      "make": "Honda",
-      "model": "CR-V",
-      "condition": "new",
-      "price": 43555.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2026 Honda CR-V Sport AWD",
       "vin": "2HKRS4H51TH111723",
       "url": "https://willyml1979-dotcom.github.io/destination-kingsway-honda-vancouver-mirror/new/0066f139ddc9.html",
@@ -1153,17 +867,6 @@
       "name": "2026 Honda CR-V Sport AWD",
       "vin": "2HKRS4H58TH111721",
       "url": "https://willyml1979-dotcom.github.io/destination-kingsway-honda-vancouver-mirror/new/bc2cec18922f.html",
-      "year": 2026,
-      "make": "Honda",
-      "model": "CR-V",
-      "condition": "new",
-      "price": 46655.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Honda CR-V Sport AWD",
-      "vin": "2HKRS4H54TH113997",
-      "url": "https://willyml1979-dotcom.github.io/destination-kingsway-honda-vancouver-mirror/new/7a46e691a2fe.html",
       "year": 2026,
       "make": "Honda",
       "model": "CR-V",
@@ -1260,17 +963,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Honda Pilot Black Edition AWD",
-      "vin": "5FNYG1H93TB503521",
-      "url": "https://willyml1979-dotcom.github.io/destination-kingsway-honda-vancouver-mirror/new/2d8b74fe0b4a.html",
-      "year": 2026,
-      "make": "Honda",
-      "model": "Pilot",
-      "condition": "new",
-      "price": 68566.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2026 Honda Pilot Touring AWD",
       "vin": "5FNYG1H74TB503767",
       "url": "https://willyml1979-dotcom.github.io/destination-kingsway-honda-vancouver-mirror/new/cb7293d85574.html",
@@ -1279,17 +971,6 @@
       "model": "Pilot",
       "condition": "new",
       "price": 68680.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Honda Pilot Black Edition AWD",
-      "vin": "5FNYG1H92TB505938",
-      "url": "https://willyml1979-dotcom.github.io/destination-kingsway-honda-vancouver-mirror/new/b6bd0f3a3130.html",
-      "year": 2026,
-      "make": "Honda",
-      "model": "Pilot",
-      "condition": "new",
-      "price": 70180.0,
       "price_currency": "CAD"
     },
     {
@@ -1304,20 +985,9 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Honda Ridgeline Black Edition AWD",
+      "name": "2026 Honda Ridgeline Black Edition AWD | Adventure Ready",
       "vin": "5FPYK3F82TB502937",
       "url": "https://willyml1979-dotcom.github.io/destination-kingsway-honda-vancouver-mirror/new/5727c641d365.html",
-      "year": 2026,
-      "make": "Honda",
-      "model": "Ridgeline",
-      "condition": "new",
-      "price": 62770.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Honda Ridgeline Black Edition",
-      "vin": "5FPYK3F86TB503315",
-      "url": "https://willyml1979-dotcom.github.io/destination-kingsway-honda-vancouver-mirror/new/cb52f2f3a364.html",
       "year": 2026,
       "make": "Honda",
       "model": "Ridgeline",
@@ -1359,75 +1029,218 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2027 Honda Civic LX",
-      "vin": "2HGFE2F27VH100018",
-      "url": "https://willyml1979-dotcom.github.io/destination-kingsway-honda-vancouver-mirror/new/4e02a4059080.html",
+      "name": "2027 Honda Civic Hatchback Hybrid Sport Touring",
+      "vin": "19XFL4H91VE400062",
+      "url": "https://willyml1979-dotcom.github.io/destination-kingsway-honda-vancouver-mirror/new/bda80cc832fd.html",
       "year": 2027,
       "make": "Honda",
-      "model": "Civic",
+      "model": "Civic Hybrid",
       "condition": "new",
-      "price": 32600.0,
+      "price": 43604.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2027 Honda Civic ",
-      "vin": "2HGFE4F83VH000207",
-      "url": "https://willyml1979-dotcom.github.io/destination-kingsway-honda-vancouver-mirror/new/d73d1ee2b7b6.html",
+      "name": "2027 Honda Civic Hatchback Hybrid Sport Touring",
+      "vin": "19XFL4H97VE400048",
+      "url": "https://willyml1979-dotcom.github.io/destination-kingsway-honda-vancouver-mirror/new/f38a9aada395.html",
       "year": 2027,
       "make": "Honda",
-      "model": "Civic",
+      "model": "Civic Hybrid",
       "condition": "new",
-      "price": 38354.0,
+      "price": 43604.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2027 Honda Civic ",
+      "name": "2027 Honda Civic Sedan Hybrid Sport Touring",
       "vin": "2HGFE4F94VH000578",
-      "url": "https://willyml1979-dotcom.github.io/destination-kingsway-honda-vancouver-mirror/new/1dbf97789736.html",
+      "url": "https://willyml1979-dotcom.github.io/destination-kingsway-honda-vancouver-mirror/new/b60d1ccddf72.html",
       "year": 2027,
       "make": "Honda",
-      "model": "Civic",
+      "model": "Civic Hybrid",
       "condition": "new",
       "price": 41854.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2027 Honda Civic Sport",
+      "name": "2027 Honda Civic Sedan Hybrid Sport",
       "vin": "2HGFE4F83VH000370",
-      "url": "https://willyml1979-dotcom.github.io/destination-kingsway-honda-vancouver-mirror/new/e8812c7aaf98.html",
+      "url": "https://willyml1979-dotcom.github.io/destination-kingsway-honda-vancouver-mirror/new/6fc93369e2bf.html",
       "year": 2027,
       "make": "Honda",
-      "model": "Civic",
+      "model": "Civic Hybrid",
       "condition": "new",
       "price": 37804.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2027 Honda Civic ",
+      "name": "2027 Honda Civic Sedan Hybrid Sport",
       "vin": "2HGFE4F88VH000512",
-      "url": "https://willyml1979-dotcom.github.io/destination-kingsway-honda-vancouver-mirror/new/1274c01560da.html",
+      "url": "https://willyml1979-dotcom.github.io/destination-kingsway-honda-vancouver-mirror/new/0580d128225b.html",
       "year": 2027,
       "make": "Honda",
-      "model": "Civic",
+      "model": "Civic Hybrid",
       "condition": "new",
       "price": 38354.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2027 Honda Civic Sport Touring",
+      "name": "2027 Honda Civic Sedan Hybrid Sport Touring",
       "vin": "2HGFE4F97VH000557",
-      "url": "https://willyml1979-dotcom.github.io/destination-kingsway-honda-vancouver-mirror/new/952c6894bce2.html",
+      "url": "https://willyml1979-dotcom.github.io/destination-kingsway-honda-vancouver-mirror/new/c6d0fa7f6536.html",
       "year": 2027,
       "make": "Honda",
-      "model": "Civic",
+      "model": "Civic Hybrid",
       "condition": "new",
       "price": 41854.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2027 Honda Civic ",
-      "vin": "2HGFE2F26VH100351",
-      "url": "https://willyml1979-dotcom.github.io/destination-kingsway-honda-vancouver-mirror/new/a299f52c7078.html",
+      "name": "2027 Honda Civic Sedan Hybrid Sport",
+      "vin": "2HGFE4F81VH000268",
+      "url": "https://willyml1979-dotcom.github.io/destination-kingsway-honda-vancouver-mirror/new/f5c8473d1885.html",
+      "year": 2027,
+      "make": "Honda",
+      "model": "Civic Hybrid",
+      "condition": "new",
+      "price": 38354.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Honda Civic Sedan Hybrid Sport Touring",
+      "vin": "2HGFE4F99VH000432",
+      "url": "https://willyml1979-dotcom.github.io/destination-kingsway-honda-vancouver-mirror/new/11d5efce3283.html",
+      "year": 2027,
+      "make": "Honda",
+      "model": "Civic Hybrid",
+      "condition": "new",
+      "price": 41854.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Honda Civic Sedan Hybrid Sport",
+      "vin": "2HGFE4F82VH000294",
+      "url": "https://willyml1979-dotcom.github.io/destination-kingsway-honda-vancouver-mirror/new/d7bcf5d6e203.html",
+      "year": 2027,
+      "make": "Honda",
+      "model": "Civic Hybrid",
+      "condition": "new",
+      "price": 38354.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Honda Civic Sedan Hybrid Sport",
+      "vin": "2HGFE4F86VH000296",
+      "url": "https://willyml1979-dotcom.github.io/destination-kingsway-honda-vancouver-mirror/new/6ea881a38596.html",
+      "year": 2027,
+      "make": "Honda",
+      "model": "Civic Hybrid",
+      "condition": "new",
+      "price": 38354.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Honda Civic Sedan Hybrid Sport Touring",
+      "vin": "2HGFE4F98VH000809",
+      "url": "https://willyml1979-dotcom.github.io/destination-kingsway-honda-vancouver-mirror/new/203d723cd3ca.html",
+      "year": 2027,
+      "make": "Honda",
+      "model": "Civic Hybrid",
+      "condition": "new",
+      "price": 41304.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Honda Civic Sedan Hybrid Sport Touring",
+      "vin": "2HGFE4F98VH000051",
+      "url": "https://willyml1979-dotcom.github.io/destination-kingsway-honda-vancouver-mirror/new/51ffb002ea34.html",
+      "year": 2027,
+      "make": "Honda",
+      "model": "Civic Hybrid",
+      "condition": "new",
+      "price": 41854.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Honda Civic Sedan Hybrid Sport",
+      "vin": "2HGFE4F88VH001403",
+      "url": "https://willyml1979-dotcom.github.io/destination-kingsway-honda-vancouver-mirror/new/84d42cff5e90.html",
+      "year": 2027,
+      "make": "Honda",
+      "model": "Civic Hybrid",
+      "condition": "new",
+      "price": 38354.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Honda Civic Sedan Hybrid Sport",
+      "vin": "2HGFE4F88VH000381",
+      "url": "https://willyml1979-dotcom.github.io/destination-kingsway-honda-vancouver-mirror/new/3e7add3004c7.html",
+      "year": 2027,
+      "make": "Honda",
+      "model": "Civic Hybrid",
+      "condition": "new",
+      "price": 38354.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Honda Civic Sedan Hybrid Sport Touring",
+      "vin": "2HGFE4F98VH001054",
+      "url": "https://willyml1979-dotcom.github.io/destination-kingsway-honda-vancouver-mirror/new/75f3261411b6.html",
+      "year": 2027,
+      "make": "Honda",
+      "model": "Civic Hybrid",
+      "condition": "new",
+      "price": 41854.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Honda Civic Sedan Hybrid Sport",
+      "vin": "2HGFE4F86VH001741",
+      "url": "https://willyml1979-dotcom.github.io/destination-kingsway-honda-vancouver-mirror/new/f703d06fecbe.html",
+      "year": 2027,
+      "make": "Honda",
+      "model": "Civic Hybrid",
+      "condition": "new",
+      "price": 38354.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Honda Civic Sedan Hybrid Sport Touring",
+      "vin": "2HGFE4F91VH001977",
+      "url": "https://willyml1979-dotcom.github.io/destination-kingsway-honda-vancouver-mirror/new/6885bdfe9afb.html",
+      "year": 2027,
+      "make": "Honda",
+      "model": "Civic Hybrid",
+      "condition": "new",
+      "price": 41854.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Honda Civic Sedan Hybrid Sport Touring",
+      "vin": "2HGFE4F98VH001961",
+      "url": "https://willyml1979-dotcom.github.io/destination-kingsway-honda-vancouver-mirror/new/b0fe1765faa4.html",
+      "year": 2027,
+      "make": "Honda",
+      "model": "Civic Hybrid",
+      "condition": "new",
+      "price": 41854.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Honda Civic Sedan Hybrid Sport Touring",
+      "vin": "2HGFE4F93VH002113",
+      "url": "https://willyml1979-dotcom.github.io/destination-kingsway-honda-vancouver-mirror/new/b4e9787359f4.html",
+      "year": 2027,
+      "make": "Honda",
+      "model": "Civic Hybrid",
+      "condition": "new",
+      "price": 41854.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Honda Civic Sedan LX",
+      "vin": "2HGFE2F27VH100018",
+      "url": "https://willyml1979-dotcom.github.io/destination-kingsway-honda-vancouver-mirror/new/a0c95948d5c7.html",
       "year": 2027,
       "make": "Honda",
       "model": "Civic",
@@ -1436,69 +1249,25 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2027 Honda Civic ",
-      "vin": "2HGFE4F81VH000268",
-      "url": "https://willyml1979-dotcom.github.io/destination-kingsway-honda-vancouver-mirror/new/27595966a1cc.html",
+      "name": "2027 Honda Civic Sedan LX",
+      "vin": "2HGFE2F26VH100351",
+      "url": "https://willyml1979-dotcom.github.io/destination-kingsway-honda-vancouver-mirror/new/87faffa0933c.html",
       "year": 2027,
       "make": "Honda",
       "model": "Civic",
       "condition": "new",
-      "price": 38354.0,
+      "price": 32600.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2027 Honda Civic ",
-      "vin": "2HGFE4F99VH000432",
-      "url": "https://willyml1979-dotcom.github.io/destination-kingsway-honda-vancouver-mirror/new/2588145a3582.html",
+      "name": "2027 Honda Civic Sedan LX",
+      "vin": "2HGFE2F2XVH101874",
+      "url": "https://willyml1979-dotcom.github.io/destination-kingsway-honda-vancouver-mirror/new/2087da15c52a.html",
       "year": 2027,
       "make": "Honda",
       "model": "Civic",
       "condition": "new",
-      "price": 41854.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2027 Honda Civic ",
-      "vin": "2HGFE4F82VH000294",
-      "url": "https://willyml1979-dotcom.github.io/destination-kingsway-honda-vancouver-mirror/new/45a752ea5bc5.html",
-      "year": 2027,
-      "make": "Honda",
-      "model": "Civic",
-      "condition": "new",
-      "price": 38354.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2027 Honda Civic ",
-      "vin": "2HGFE4F86VH000296",
-      "url": "https://willyml1979-dotcom.github.io/destination-kingsway-honda-vancouver-mirror/new/0a67da7db58d.html",
-      "year": 2027,
-      "make": "Honda",
-      "model": "Civic",
-      "condition": "new",
-      "price": 38354.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2027 Honda Civic ",
-      "vin": "2HGFE4F98VH000809",
-      "url": "https://willyml1979-dotcom.github.io/destination-kingsway-honda-vancouver-mirror/new/9e06ddd4b00c.html",
-      "year": 2027,
-      "make": "Honda",
-      "model": "Civic",
-      "condition": "new",
-      "price": 41304.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2027 Honda Civic ",
-      "vin": "2HGFE4F98VH000051",
-      "url": "https://willyml1979-dotcom.github.io/destination-kingsway-honda-vancouver-mirror/new/cc0e5dd2eb69.html",
-      "year": 2027,
-      "make": "Honda",
-      "model": "Civic",
-      "condition": "new",
-      "price": 41854.0,
+      "price": 32600.0,
       "price_currency": "CAD"
     },
     {
@@ -1532,17 +1301,6 @@
       "model": "CR-V",
       "condition": "new",
       "price": 50174.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2027 Honda CR-V Hybrid EX-L AWD | Adventure Ready",
-      "vin": "2HKRS6H72VH201172",
-      "url": "https://willyml1979-dotcom.github.io/destination-kingsway-honda-vancouver-mirror/new/e32bd2bd6a42.html",
-      "year": 2027,
-      "make": "Honda",
-      "model": "CR-V",
-      "condition": "new",
-      "price": 52974.0,
       "price_currency": "CAD"
     },
     {
@@ -1624,30 +1382,8 @@
     },
     {
       "name": "2027 Honda CR-V Hybrid EX-L AWD",
-      "vin": "2HKRS6H75VH201831",
-      "url": "https://willyml1979-dotcom.github.io/destination-kingsway-honda-vancouver-mirror/new/61996a963638.html",
-      "year": 2027,
-      "make": "Honda",
-      "model": "CR-V",
-      "condition": "new",
-      "price": 52424.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2027 Honda CR-V Hybrid EX-L AWD",
       "vin": "2HKRS6H73VH201472",
       "url": "https://willyml1979-dotcom.github.io/destination-kingsway-honda-vancouver-mirror/new/09b14d73e3db.html",
-      "year": 2027,
-      "make": "Honda",
-      "model": "CR-V",
-      "condition": "new",
-      "price": 52974.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2027 Honda CR-V Hybrid EX-L AWD",
-      "vin": "2HKRS6H72VH200426",
-      "url": "https://willyml1979-dotcom.github.io/destination-kingsway-honda-vancouver-mirror/new/810cae38fab6.html",
       "year": 2027,
       "make": "Honda",
       "model": "CR-V",
@@ -1675,17 +1411,6 @@
       "model": "CR-V",
       "condition": "new",
       "price": 51574.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2027 Honda CR-V Hybrid Touring",
-      "vin": "2HKRS6H9XVH204760",
-      "url": "https://willyml1979-dotcom.github.io/destination-kingsway-honda-vancouver-mirror/new/60dbc403df7f.html",
-      "year": 2027,
-      "make": "Honda",
-      "model": "CR-V",
-      "condition": "new",
-      "price": 55474.0,
       "price_currency": "CAD"
     },
     {
@@ -1745,17 +1470,6 @@
     },
     {
       "name": "2027 Honda CR-V Hybrid EX-L",
-      "vin": "2HKRS6H72VH202743",
-      "url": "https://willyml1979-dotcom.github.io/destination-kingsway-honda-vancouver-mirror/new/10578831c2a0.html",
-      "year": 2027,
-      "make": "Honda",
-      "model": "CR-V",
-      "condition": "new",
-      "price": 52974.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2027 Honda CR-V Hybrid EX-L",
       "vin": "2HKRS6H70VH201333",
       "url": "https://willyml1979-dotcom.github.io/destination-kingsway-honda-vancouver-mirror/new/474443abe4b2.html",
       "year": 2027,
@@ -1763,17 +1477,6 @@
       "model": "CR-V",
       "condition": "new",
       "price": 52974.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2027 Honda CR-V Hybrid Touring",
-      "vin": "2HKRS6H97VH204053",
-      "url": "https://willyml1979-dotcom.github.io/destination-kingsway-honda-vancouver-mirror/new/60fea6d2c44a.html",
-      "year": 2027,
-      "make": "Honda",
-      "model": "CR-V",
-      "condition": "new",
-      "price": 55474.0,
       "price_currency": "CAD"
     },
     {
@@ -1788,20 +1491,108 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2027 Honda HR-V Sport AWD CVT",
-      "vin": "3CZRZ2H56VM100949",
-      "url": "https://willyml1979-dotcom.github.io/destination-kingsway-honda-vancouver-mirror/new/b68565ba664b.html",
+      "name": "2027 Honda CR-V Hybrid Touring",
+      "vin": "2HKRS6H96VH205064",
+      "url": "https://willyml1979-dotcom.github.io/destination-kingsway-honda-vancouver-mirror/new/d179463f3e2f.html",
       "year": 2027,
       "make": "Honda",
-      "model": "HR-V",
+      "model": "CR-V",
       "condition": "new",
-      "price": 40180.0,
+      "price": 55474.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2027 Honda HR-V Sport AWD",
-      "vin": "3CZRZ2H59VM100637",
-      "url": "https://willyml1979-dotcom.github.io/destination-kingsway-honda-vancouver-mirror/new/ba659aefdd18.html",
+      "name": "2027 Honda CR-V Hybrid Sport",
+      "vin": "2HKRS6H5XVH208773",
+      "url": "https://willyml1979-dotcom.github.io/destination-kingsway-honda-vancouver-mirror/new/13db4744d0e6.html",
+      "year": 2027,
+      "make": "Honda",
+      "model": "CR-V",
+      "condition": "new",
+      "price": 49624.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Honda CR-V Hybrid Touring",
+      "vin": "2HKRS6H95VH208599",
+      "url": "https://willyml1979-dotcom.github.io/destination-kingsway-honda-vancouver-mirror/new/82b1a1a75fcb.html",
+      "year": 2027,
+      "make": "Honda",
+      "model": "CR-V",
+      "condition": "new",
+      "price": 55474.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Honda CR-V Hybrid Sport",
+      "vin": "2HKRS6H5XVH209342",
+      "url": "https://willyml1979-dotcom.github.io/destination-kingsway-honda-vancouver-mirror/new/ef04e9af8984.html",
+      "year": 2027,
+      "make": "Honda",
+      "model": "CR-V",
+      "condition": "new",
+      "price": 49624.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Honda CR-V Hybrid EX-L",
+      "vin": "2HKRS6H74VH209080",
+      "url": "https://willyml1979-dotcom.github.io/destination-kingsway-honda-vancouver-mirror/new/1f3cc1368fa7.html",
+      "year": 2027,
+      "make": "Honda",
+      "model": "CR-V",
+      "condition": "new",
+      "price": 52974.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Honda CR-V Hybrid Touring",
+      "vin": "2HKRS6H90VH209241",
+      "url": "https://willyml1979-dotcom.github.io/destination-kingsway-honda-vancouver-mirror/new/c49e022d224c.html",
+      "year": 2027,
+      "make": "Honda",
+      "model": "CR-V",
+      "condition": "new",
+      "price": 55474.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Honda CR-V Hybrid EX-L",
+      "vin": "2HKRS6H7XVH209634",
+      "url": "https://willyml1979-dotcom.github.io/destination-kingsway-honda-vancouver-mirror/new/7c965592a60a.html",
+      "year": 2027,
+      "make": "Honda",
+      "model": "CR-V",
+      "condition": "new",
+      "price": 52974.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Honda CR-V Hybrid Touring",
+      "vin": "2HKRS6H95VH210188",
+      "url": "https://willyml1979-dotcom.github.io/destination-kingsway-honda-vancouver-mirror/new/ea315c47a206.html",
+      "year": 2027,
+      "make": "Honda",
+      "model": "CR-V",
+      "condition": "new",
+      "price": 54924.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Honda CR-V Hybrid EX-L",
+      "vin": "2HKRS6H77VH202060",
+      "url": "https://willyml1979-dotcom.github.io/destination-kingsway-honda-vancouver-mirror/new/02e6c75940f1.html",
+      "year": 2027,
+      "make": "Honda",
+      "model": "CR-V",
+      "condition": "new",
+      "price": 52424.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Honda HR-V Sport AWD CVT",
+      "vin": "3CZRZ2H56VM100949",
+      "url": "https://willyml1979-dotcom.github.io/destination-kingsway-honda-vancouver-mirror/new/b68565ba664b.html",
       "year": 2027,
       "make": "Honda",
       "model": "HR-V",
@@ -1832,17 +1623,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2027 Honda HR-V Sport AWD",
-      "vin": "3CZRZ2H59VM105398",
-      "url": "https://willyml1979-dotcom.github.io/destination-kingsway-honda-vancouver-mirror/new/9c6d0b858b4b.html",
-      "year": 2027,
-      "make": "Honda",
-      "model": "HR-V",
-      "condition": "new",
-      "price": 40180.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2027 Honda HR-V LX AWD",
       "vin": "3CZRZ2H32VM100283",
       "url": "https://willyml1979-dotcom.github.io/destination-kingsway-honda-vancouver-mirror/new/5307e976c6cf.html",
@@ -1850,7 +1630,7 @@
       "make": "Honda",
       "model": "HR-V",
       "condition": "new",
-      "price": 36780.0,
+      "price": 36880.0,
       "price_currency": "CAD"
     },
     {
@@ -1876,17 +1656,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2027 Honda HR-V LX",
-      "vin": "3CZRZ2H36VM108760",
-      "url": "https://willyml1979-dotcom.github.io/destination-kingsway-honda-vancouver-mirror/new/bd31fce3be64.html",
-      "year": 2027,
-      "make": "Honda",
-      "model": "HR-V",
-      "condition": "new",
-      "price": 36330.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2027 Honda HR-V Sport",
       "vin": "3CZRZ2H57VM104685",
       "url": "https://willyml1979-dotcom.github.io/destination-kingsway-honda-vancouver-mirror/new/51cac8dc2f2e.html",
@@ -1901,6 +1670,50 @@
       "name": "2027 Honda HR-V EX-L",
       "vin": "3CZRZ2H77VM107233",
       "url": "https://willyml1979-dotcom.github.io/destination-kingsway-honda-vancouver-mirror/new/ebb9b005aa1c.html",
+      "year": 2027,
+      "make": "Honda",
+      "model": "HR-V",
+      "condition": "new",
+      "price": 42980.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Honda HR-V LX",
+      "vin": "3CZRZ1H36VM101978",
+      "url": "https://willyml1979-dotcom.github.io/destination-kingsway-honda-vancouver-mirror/new/e5fc55b20f9d.html",
+      "year": 2027,
+      "make": "Honda",
+      "model": "HR-V",
+      "condition": "new",
+      "price": 34030.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Honda HR-V LX",
+      "vin": "3CZRZ2H34VM109521",
+      "url": "https://willyml1979-dotcom.github.io/destination-kingsway-honda-vancouver-mirror/new/20ab60e3b5b1.html",
+      "year": 2027,
+      "make": "Honda",
+      "model": "HR-V",
+      "condition": "new",
+      "price": 36880.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Honda HR-V Sport",
+      "vin": "3CZRZ2H56VM100496",
+      "url": "https://willyml1979-dotcom.github.io/destination-kingsway-honda-vancouver-mirror/new/a76a0489a7a3.html",
+      "year": 2027,
+      "make": "Honda",
+      "model": "HR-V",
+      "condition": "new",
+      "price": 40180.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Honda HR-V EX-L",
+      "vin": "3CZRZ2H77VM109631",
+      "url": "https://willyml1979-dotcom.github.io/destination-kingsway-honda-vancouver-mirror/new/34189c142934.html",
       "year": 2027,
       "make": "Honda",
       "model": "HR-V",
@@ -1954,17 +1767,6 @@
     },
     {
       "name": "2027 Honda Passport ",
-      "vin": "5FNYF9H89VB500229",
-      "url": "https://willyml1979-dotcom.github.io/destination-kingsway-honda-vancouver-mirror/new/56a0e0fc8a04.html",
-      "year": 2027,
-      "make": "Honda",
-      "model": "Passport",
-      "condition": "new",
-      "price": 65970.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2027 Honda Passport ",
       "vin": "5FNYF9H89VB500733",
       "url": "https://willyml1979-dotcom.github.io/destination-kingsway-honda-vancouver-mirror/new/3627e144f8fb.html",
       "year": 2027,
@@ -1975,14 +1777,25 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2027 Honda Passport ",
-      "vin": "5FNYF9H84VB500168",
-      "url": "https://willyml1979-dotcom.github.io/destination-kingsway-honda-vancouver-mirror/new/cd7346efc48c.html",
+      "name": "2027 Honda Passport TrailSport Touring",
+      "vin": "5FNYF9H81VB500998",
+      "url": "https://willyml1979-dotcom.github.io/destination-kingsway-honda-vancouver-mirror/new/cf1c8fe17cce.html",
       "year": 2027,
       "make": "Honda",
       "model": "Passport",
       "condition": "new",
       "price": 65970.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Honda Passport TrailSport Touring Blackout",
+      "vin": "5FNYF9H84VB500932",
+      "url": "https://willyml1979-dotcom.github.io/destination-kingsway-honda-vancouver-mirror/new/d5b955bafd3c.html",
+      "year": 2027,
+      "make": "Honda",
+      "model": "Passport",
+      "condition": "new",
+      "price": 67470.0,
       "price_currency": "CAD"
     }
   ]
